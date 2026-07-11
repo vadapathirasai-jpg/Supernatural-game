@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case File 001: Haunted Cinema</title>
+    <!-- Google Fonts for retro/CRT aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>CASE FILE 001: HAUNTED CINEMA</h1>
+            <div class="subtitle">EVIDENCE RECORDER v1.04 - ENTRANCE LOBBY</div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="crt-overlay"></div>
+        </div>
+
+        <footer>
+            <div class="control-hints">
+                <span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span> Move | 
+                <span class="key">MOUSE</span> Aim Flashlight | 
+                <span class="key">HOLD RIGHT-CLICK</span> (or <span class="key">SHIFT</span> / <span class="key">C</span>) Camera Vision
+            </div>
+        </footer>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
